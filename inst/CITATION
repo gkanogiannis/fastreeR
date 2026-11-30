@@ -1,13 +1,28 @@
-citHeader("To cite fastreeR in publications use:")
+citHeader("To cite fastreeR in publications, please cite the package. The underlying Java code was first described in the 2016 article below.")
 
-citEntry(
-  entry    = "Article",
-  title    = "A scalable assembly-free variable selection algorithm for biomarker discovery from metagenomes",
-  author   = "Anestis Gkanogiannis and Thomas Bruls",
-  journal  = "BMC Bioinformatics",
-  year     = "2016",
-  volume   = "Aug 19;17(1):311",
-  doi = "10.1186/s12859-016-1186-3",
-  url = "https://dx.doi.org/10.1186/s12859-016-1186-3",
-  textVersion = ""
+bibentry(
+  bibtype = "Manual",
+  title   = "fastreeR: Phylogenetic, Distance and Other Calculations on VCF and Fasta Files",
+  author  = person("Anestis", "Gkanogiannis"),
+  year    = format(Sys.Date(), "%Y"),
+  note    = paste("R package version", meta$Version),
+  doi     = "10.18129/B9.bioc.fastreeR",
+  url     = "https://bioconductor.org/packages/fastreeR"
+)
+
+bibentry(
+  bibtype = "Article",
+  title   = "A scalable assembly-free variable selection algorithm for biomarker discovery from metagenomes",
+  author  = c(
+    person("Anestis", "Gkanogiannis"),
+    person("Stéphane", "Gazut"),
+    person("Marcel", "Salanoubat"),
+    person("Sawsan", "Kanj"),
+    person("Thomas", "Brüls")
+  ),
+  journal = "BMC Bioinformatics",
+  year    = 2016,
+  volume  = 17,
+  pages   = "311",
+  doi     = "10.1186/s12859-016-1186-3"
 )
